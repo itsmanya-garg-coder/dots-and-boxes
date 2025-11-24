@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bprrtd53k1rjt"]
+
+[ext_resource type="Texture2D" uid="uid://dn8yq4aehbqbg" path="res://assets/dots.png" id="1_tfqy4"]
+
+[node name="dots" type="Sprite2D"]
+texture = ExtResource("1_tfqy4")

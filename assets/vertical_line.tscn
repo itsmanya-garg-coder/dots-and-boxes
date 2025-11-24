@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cetb4gkcbt3e0"]
+
+[ext_resource type="Script" uid="uid://dwbj7hej36s4a" path="res://scripts/click.gd" id="1_8qhjd"]
+[ext_resource type="Texture2D" uid="uid://d0yxaxpqo6mfj" path="res://assets/vertical line.png" id="1_j5ni1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j5ni1"]
+size = Vector2(10, 80)
+
+[node name="vertical_line" type="Area2D"]
+script = ExtResource("1_8qhjd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_j5ni1")
+
+[node name="Line" type="Sprite2D" parent="."]
+texture = ExtResource("1_j5ni1")

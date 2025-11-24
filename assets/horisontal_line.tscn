@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cw14h3ccosa3x"]
+
+[ext_resource type="Texture2D" uid="uid://mwmkxx28micu" path="res://assets/horisontal line.png" id="1_13ksm"]
+[ext_resource type="Script" uid="uid://dwbj7hej36s4a" path="res://scripts/click.gd" id="1_uiq1s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13ksm"]
+size = Vector2(80, 10)
+
+[node name="horisontal_line" type="Area2D"]
+script = ExtResource("1_uiq1s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_13ksm")
+
+[node name="Line" type="Sprite2D" parent="."]
+texture = ExtResource("1_13ksm")

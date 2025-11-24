@@ -1,0 +1,92 @@
+[gd_scene load_steps=6 format=3 uid="uid://cp3opadj4k0d1"]
+
+[ext_resource type="PackedScene" uid="uid://cetb4gkcbt3e0" path="res://assets/vertical_line.tscn" id="1_2ofxl"]
+[ext_resource type="Script" uid="uid://cwaux0vwosv82" path="res://scripts/turns.gd" id="1_n5ebr"]
+[ext_resource type="PackedScene" uid="uid://cw14h3ccosa3x" path="res://assets/horisontal_line.tscn" id="2_lpx4e"]
+[ext_resource type="PackedScene" uid="uid://bprrtd53k1rjt" path="res://assets/dots.tscn" id="3_n5ebr"]
+[ext_resource type="Texture2D" uid="uid://dn8yq4aehbqbg" path="res://assets/dots.png" id="4_lpx4e"]
+
+[node name="game" type="Node2D"]
+position = Vector2(1, 0)
+script = ExtResource("1_n5ebr")
+
+[node name="grid" type="Node2D" parent="."]
+
+[node name="vertical-line" type="Node2D" parent="grid"]
+position = Vector2(-436, -153)
+
+[node name="vertical_line" parent="grid/vertical-line" instance=ExtResource("1_2ofxl")]
+position = Vector2(515, 113)
+
+[node name="vertical_line2" parent="grid/vertical-line" instance=ExtResource("1_2ofxl")]
+position = Vector2(435, 113)
+
+[node name="vertical_line3" parent="grid/vertical-line" instance=ExtResource("1_2ofxl")]
+position = Vector2(435, 193)
+
+[node name="vertical_line_1" parent="grid/vertical-line" instance=ExtResource("1_2ofxl")]
+position = Vector2(355, 113)
+
+[node name="vertical_line4" parent="grid/vertical-line" instance=ExtResource("1_2ofxl")]
+position = Vector2(515, 193)
+
+[node name="vertical_line5" parent="grid/vertical-line" instance=ExtResource("1_2ofxl")]
+position = Vector2(355, 193)
+
+[node name="horisontal line" type="Node2D" parent="grid"]
+position = Vector2(-436, -153)
+
+[node name="horisontal_line" parent="grid/horisontal line" instance=ExtResource("2_lpx4e")]
+position = Vector2(395, 73)
+
+[node name="horisontal_line2" parent="grid/horisontal line" instance=ExtResource("2_lpx4e")]
+position = Vector2(475, 73)
+
+[node name="horisontal_line3" parent="grid/horisontal line" instance=ExtResource("2_lpx4e")]
+position = Vector2(475, 153)
+
+[node name="horisontal_line4" parent="grid/horisontal line" instance=ExtResource("2_lpx4e")]
+position = Vector2(475, 233)
+
+[node name="horisontal_line5" parent="grid/horisontal line" instance=ExtResource("2_lpx4e")]
+position = Vector2(395, 233)
+
+[node name="horisontal_line6" parent="grid/horisontal line" instance=ExtResource("2_lpx4e")]
+position = Vector2(395, 153)
+
+[node name="dots" type="Node2D" parent="."]
+position = Vector2(-183, -37)
+
+[node name="dots" parent="dots" instance=ExtResource("3_n5ebr")]
+position = Vector2(104, -40)
+
+[node name="Dots" type="Sprite2D" parent="dots"]
+position = Vector2(103, 116)
+texture = ExtResource("4_lpx4e")
+
+[node name="Dots2" type="Sprite2D" parent="dots"]
+position = Vector2(261, -43)
+texture = ExtResource("4_lpx4e")
+
+[node name="Dots3" type="Sprite2D" parent="dots"]
+position = Vector2(262, 115)
+texture = ExtResource("4_lpx4e")
+
+[node name="dots2" parent="dots" instance=ExtResource("3_n5ebr")]
+position = Vector2(103, 37)
+
+[node name="dots3" parent="dots" instance=ExtResource("3_n5ebr")]
+position = Vector2(182, 37)
+
+[node name="dots4" parent="dots" instance=ExtResource("3_n5ebr")]
+position = Vector2(262, 36)
+
+[node name="dots5" parent="dots" instance=ExtResource("3_n5ebr")]
+position = Vector2(182, -43)
+
+[node name="Dots4" type="Sprite2D" parent="dots"]
+position = Vector2(182, 118)
+texture = ExtResource("4_lpx4e")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+scale = Vector2(0.1, 0.1)
